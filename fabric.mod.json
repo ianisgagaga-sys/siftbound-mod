@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "soulbound",
+  "version": "1.0.0",
+  "name": "Soulbound",
+  "description": "An enchantment that returns the item to your inventory when you die.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.soulbound.SoulboundMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "soulbound.mixins.json"
+  ]
+}
